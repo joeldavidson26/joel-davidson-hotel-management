@@ -1,0 +1,47 @@
+<!-- HOTEL IMAGE GALLERY -->
+<section class="gallery">
+    <h2>Explore Our Hotel</h2>
+    <p class="gallery-subtitle">
+        Discover the beauty and comfort of Sunrise Hotel.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+                 alt="Hotel Exterior" onclick="openImage(this)">
+            <h3>Hotel Exterior</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32"
+                 alt="Luxury Bedroom" onclick="openImage(this)">
+            <h3>Luxury Rooms</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d"
+                 alt="Swimming Pool" onclick="openImage(this)">
+            <h3>Swimming Pool</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a"
+                 alt="Hotel Interior" onclick="openImage(this)">
+            <h3>Hotel Interior</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                 alt="Hotel Suite" onclick="openImage(this)">
+            <h3>Deluxe Suite</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- IMAGE VIEWER -->
+<div id="imageViewer" class="image-viewer" onclick="closeImage()">
+    <span class="close">&times;</span>
+    <img id="largeImage" alt="Hotel gallery preview">
+</div>
